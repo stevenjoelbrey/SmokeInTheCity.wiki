@@ -8,7 +8,7 @@ the scripts.
 
 Coding order to re-create this analysis using this code. 
 1. DownloadEPAData.R 
-2. createEPASpeciesArray.R 
-3. mergeAnnualTimeSeries.R 
+1. createEPASpeciesArray.R 
+1. mergeAnnualTimeSeries.R 
 
 Next get the HMS data and create the time series masks and data packets. 
