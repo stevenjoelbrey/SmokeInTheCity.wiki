@@ -7,8 +7,12 @@ the scripts.
 
 
 Coding order to re-create this analysis using this code. 
-1. DownloadEPAData.R 
-1. createEPASpeciesArray.R 
-1. mergeAnnualTimeSeries.R 
+DownloadEPAData.R 
+
+createEPASpeciesArray.R 
+
+mergeAnnualTimeSeries.R 
+
+compareData.R - has a function to compare the data I have stored and use for analysis vs. that which can be interactively plotted on the EPA's website. http://www3.epa.gov/airdata/ad_viz_plotval.html
 
 Next get the HMS data and create the time series masks and data packets. 
