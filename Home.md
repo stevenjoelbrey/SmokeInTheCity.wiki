@@ -7,11 +7,12 @@ the scripts.
 
 
 Coding order to re-create this analysis using this code. 
-**DownloadEPAData.R **
 
-**createEPASpeciesArray.R **
+**DownloadEPAData.R**
 
-**mergeAnnualTimeSeries.R **
+**createEPASpeciesArray.R**
+
+**mergeAnnualTimeSeries.R**
 
 **compareData.R** - has a function to compare the data I have stored and use for analysis vs. that which can be interactively plotted on the EPA's website. http://www3.epa.gov/airdata/ad_viz_plotval.html
 
