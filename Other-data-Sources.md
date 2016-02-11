@@ -1,3 +1,3 @@
-The NEI data is from our cluster at CSU. We  use it in GEOS-Chem. 
+The NEI data is from our cluster at CSU. We  use it in GEOS-Chem. It is in **NEI/**
 
-**FireData/HMS_Smoke/**
+HMS GIS Smoke data is in **FireData/HMS_Smoke/**. It was downloaded from ftp://satepsanone.nesdis.noaa.gov/volcano/FIRE/HMS_smoke/ . The data availability here is the reason the analysis starts at 2005. It ends at 2014 because this analysis was first performed the summer of 2015 and 2015 summer data was not yet available. 
