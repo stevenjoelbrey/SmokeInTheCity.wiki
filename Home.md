@@ -1,4 +1,4 @@
-Welcome to the SmokeInTheCity wiki!
+## Welcome to the SmokeInTheCity wiki!
 
 In an effort to be as open, transparent, and reproducible as possible I am moving my analysis from a Colorado State University cluster to a public project online.  
 
@@ -7,12 +7,12 @@ the scripts.
 
 
 Coding order to re-create this analysis using this code. 
-DownloadEPAData.R 
+**DownloadEPAData.R **
 
-createEPASpeciesArray.R 
+**createEPASpeciesArray.R **
 
-mergeAnnualTimeSeries.R 
+**mergeAnnualTimeSeries.R **
 
-compareData.R - has a function to compare the data I have stored and use for analysis vs. that which can be interactively plotted on the EPA's website. http://www3.epa.gov/airdata/ad_viz_plotval.html
+**compareData.R** - has a function to compare the data I have stored and use for analysis vs. that which can be interactively plotted on the EPA's website. http://www3.epa.gov/airdata/ad_viz_plotval.html
 
 Next get the HMS data and create the time series masks and data packets. 
