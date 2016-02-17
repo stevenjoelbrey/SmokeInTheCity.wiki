@@ -17,3 +17,5 @@ Coding order to re-create this analysis using this code.
 **compareData.R** - has a function to compare the data I have stored and use for analysis vs. that which can be interactively plotted on the EPA's website. http://www3.epa.gov/airdata/ad_viz_plotval.html
 
 Next get the HMS data and create the time series masks and data packets. 
+
+downLoadHMSSmokeData.R , gets the HMS data stored online at ftp://satepsanone.nesdis.noaa.gov/volcano/FIRE/HMS_smoke/
