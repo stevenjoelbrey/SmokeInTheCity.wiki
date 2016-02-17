@@ -18,4 +18,9 @@ Coding order to re-create this analysis using this code.
 
 Next get the HMS data and create the time series masks and data packets. 
 
-downLoadHMSSmokeData.R , gets the HMS data stored online at ftp://satepsanone.nesdis.noaa.gov/volcano/FIRE/HMS_smoke/
+**downLoadHMSSmokeData.R** - gets the HMS data stored online at ftp://satepsanone.nesdis.noaa.gov/volcano/FIRE/HMS_smoke/
+
+Subset all the data of interest by May-September and create a packet of data to use for analysis. This requires reading in PM and smoke data and matching them all to ozone measurements. This is handled by
+
+**readGISSmokeData.R**
+
