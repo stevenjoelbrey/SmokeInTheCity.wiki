@@ -30,7 +30,7 @@ Another important function is **subsetECMWFData.R**. This data subsets the very 
 
 **assignECMWFDataToMonitor.R** is used every time the analysisPipeline.R is run and the temperature argument is == "ecmwf". A function is used to find the appropriate gridpoint's temperature data and match the time series to the measured PM and ozone data. 
 
-**Estimating the difference in smoke-impacted and smoke-free ozone MDA8 values**
+## Estimating the difference in smoke-impacted and smoke-free ozone MDA8 values
 
 
 
