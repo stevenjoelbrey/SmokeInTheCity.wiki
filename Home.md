@@ -28,5 +28,11 @@ This script creates an analysis data packet that includes ozone data, PM data, a
 
 Another important function is **subsetECMWFData.R**. This data subsets the very large netcdf data downloaded from ecmwf (http://apps.ecmwf.int/datasets/data/interim-full-daily/levtype=sfc/). Details on what data needs to be downloaded, including URLs and an image of the selection made to download the file can be found in /ecmwfData. The nc file is too big to make working with it nice and friendly. **subsetECMWFData.R** takes the downloaded data, rotates the grid to be much friendlier for plotting and working with in R and returns an .RData file of the data needed for **assignECMWFDataToMonitor.R**.
 
-**assignECMWFDataToMonitor.R**
+**assignECMWFDataToMonitor.R** is used every time the analysisPipeline.R is run and the temperature argument is == "ecmwf". A function is used to find the appropriate gridpoint's temperature data and match the time series to the measured PM and ozone data. 
+
+**Estimating the difference in smoke-impacted and smoke-free ozone MDA8 values**
+
+
+
+
 
