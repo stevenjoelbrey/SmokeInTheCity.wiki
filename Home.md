@@ -24,3 +24,9 @@ Subset all the data of interest by May-September and create a packet of data to 
 
 **readGISSmokeData.R**
 
+This script creates an analysis data packet that includes ozone data, PM data, and masks indicating when a surface monitor was smoke-impacted based on arguments passed to readGISSmokeData.R
+
+Another important function is **subsetECMWFData.R**. This data subsets the very large netcdf data downloaded from ecmwf. Details on what data needs to be downloaded, including URLs and an image of the selection made to download the file can be found in /ecmwfData. The nc file is too big to make working with it nice and friendly. **subsetECMWFData.R** takes the downloaded data, rotates the grid to be much friendlier for plotting and working with in R and returns an .RData file of the data needed for **assignECMWFDataToMonitor.R**.
+
+**assignECMWFDataToMonitor.R**
+
