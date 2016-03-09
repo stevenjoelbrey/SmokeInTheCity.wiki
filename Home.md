@@ -28,9 +28,13 @@ This script creates an analysis data packet that includes ozone data, PM data, a
 
 Another important function is **subsetECMWFData.R**. This data subsets the very large netcdf data downloaded from ecmwf (http://apps.ecmwf.int/datasets/data/interim-full-daily/levtype=sfc/). Details on what data needs to be downloaded, including URLs and an image of the selection made to download the file can be found in /ecmwfData. The nc file is too big to make working with it nice and friendly. **subsetECMWFData.R** takes the downloaded data, rotates the grid to be much friendlier for plotting and working with in R and returns an .RData file of the data needed for **assignECMWFDataToMonitor.R**.
 
-**assignECMWFDataToMonitor.R** is used every time the analysisPipeline.R is run and the temperature argument is == "ecmwf". A function is used to find the appropriate gridpoint's temperature data and match the time series to the measured PM and ozone data. 
+**assignECMWFDataToMonitor.R** is used every time the runAnalysisPipeline.R is run and the temperature argument is == "ecmwf". A function is used to find the appropriate gridpoint's temperature data and match the time series to the measured PM and ozone data. 
+
+**getWeatherData.R** is used every time the runAnalysisPipeline.R is run and temperature argument is == "wunderground". This function pulls the data from the nearest airport temperature station based on the maxDistance argument specified. 
 
 ## Estimating the difference in smoke-impacted and smoke-free ozone MDA8 values
+
+**runAnalysisPipeline.R** is the script that can be run to create analysis figures based on the arguments specified in the header of the script. This script will NOT WORK until you have the needed ecmwfData/ .RData files. These files are too big to store online. If you want these files you either need to download the netcdf data yourself and use R/subsetECMWFData.R to generate the required .RData files or you can contact me and I will send you the files you need. Eventually these files will be available for download from my research website.  
 
 
 
