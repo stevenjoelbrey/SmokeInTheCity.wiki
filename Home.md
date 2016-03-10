@@ -2,8 +2,7 @@
 
 In an effort to be as open, transparent, and reproducible as possible I am moving my analysis from a Colorado State University cluster to a public project online.  
 
-Eventually this Wiki will contain all the code used to perform my analysis + a walkthrough of the order of which the run 
-the scripts. 
+This repository contains all the code used in the analysis of 10.1021/acs.est.5b05218. 
 
 
 Coding order to re-create this analysis using this code. 
