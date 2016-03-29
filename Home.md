@@ -2,7 +2,7 @@
 
 In an effort to be as open, transparent, and reproducible as possible I am moving my analysis from a Colorado State University cluster to a public project online.  
 
-This repository contains all the code used in the analysis of 10.1021/acs.est.5b05218. 
+This repository contains all the code used in the analysis of the ES&T publication (http://pubs.acs.org/doi/abs/10.1021/acs.est.5b05218). Make sure to see the correction (http://pubs.acs.org/doi/abs/10.1021/acs.est.6b01175).
 
 
 Coding order to re-create this analysis using this code. 
